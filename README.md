@@ -15,4 +15,5 @@ A responsive weather website built with HTML, CSS, and  JavaScript. Search for a
 ## How to run
 1. Clone this repository
 2. Add your API key in `meteo-copie.js`
-3. Open `meteo.html` in your browser
+3. In `meteo.html` you change script src to meteo-copie.js
+4. Open `meteo.html` in your browser
